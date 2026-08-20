@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Security.Cryptography.X509Certificates;
 
 public class Student
 {
@@ -14,8 +15,59 @@ public class Student
     }
 
     // TODO: write instance methods here
+    public string GetName()
+    {
+        return name;
+    }
+    
+    public string GetScore()
+    {
+        return score; 
+    }
 
+    public bool IsPassed()
+    {
+        return score >= 5.0;
+    }
+
+    public string GetClassification()
+    {
+        if (score >= 8.0)
+            return "Excellent";
+        else if (score >= 6.5)
+            return "Good";
+        else if (score >= 5.0)
+            return "Average";
+        else
+            return "Weak";
+    }
     // TODO: write static methods here
+    public static int GetTotalStudents()
+        { return totalStudents;  }
+    public static Student FindTopStudent(Student[] students)
+    {
+        Student topStudent = students[0];
+        foreach (Student s in students)
+        {
+            if (s.score > topStudent.score)
+            {
+                topStudent = s;
+            }
+            return topStudent;
+        }
+    }
+    public static double CalculateAverageScore(Student[] students)
+    {
+        double sum = 0;
+        foreach (Student s in students)
+        {
+            sum += s.score;
+        }
+        return sum / students.Length;
+    }
+
+
+
 }
 
 class Program
@@ -23,6 +75,28 @@ class Program
     static void Main(string[] args)
     {
         // TODO: create array of Student objects
+        Student[] students =
+        {
+            new Student ("Bao","9.0"),
+            new Student ("An", "8.5"),
+            new Student ("Phong","7.8"),
+            new Student ("Huy", "6.0"),
+            new Student ("Nam", "4.5")
+
+        };
+        Console.WriteLine("Total Students: "+ Student.GetTotalStudents());
         // TODO: call static and instance methods as required
+        Console.WriteLine("\nStudent List: ");
+        foreach (Student s in students)
+        {
+            Console.WriteLine($"Name: {s.GetName()}, " + $"Score: {s.GetScore()}, " + $"Classification: {s.GetClassification()}, " + $"Passed: {s.IsPassed()}");
+        }
+        Student topStudent = Student.FindTopStudent(student s);
+
+        Console.WriteLine("\nTop Student");
+
+        Console.WriteLine($"Student: {topStudent.GetName()}, " + $"Score: {topStudent.GetScore()}");
+
+        Console.WriteLine($"\nAverage Score: {Student.CalculateAverageScore(students):F2}");
     }
 }
