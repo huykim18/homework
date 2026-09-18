@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Homework.Inheritance.Bai2.Sach" Collapsed="true">
+    <Position X="5.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAQAAAAAIAABAAEAAAAAAAAAAAACAAAAAAAAAgAIAA=</HashCode>
+      <FileName>Inheritance\Bai2\Sach.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Homework.Inheritance.Bai2.SachGiaoKhoa" Collapsed="true">
+    <Position X="2.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAEAAAAAEAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Inheritance\Bai2\SachGiaoKhoa.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Homework.Inheritance.Bai2.SachThamKhao" Collapsed="true">
+    <Position X="7.75" Y="2.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABCAEAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Inheritance\Bai2\SachThamKhao.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

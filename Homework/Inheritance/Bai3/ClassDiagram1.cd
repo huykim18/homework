@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Homework.Inheritance.Bai3.GiaoDich">
+    <Position X="6.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAIAAAEgAAAAAAAAAAACIAAgAIAAAgAAAA=</HashCode>
+      <FileName>Inheritance\Bai3\GiaoDichcs.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Homework.Inheritance.Bai3.GiaoDichTienTe">
+    <Position X="3.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABAAAAAAIIAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Inheritance\Bai3\GiaoDichTienTe.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Homework.Inheritance.Bai3.GiaoDichVang">
+    <Position X="8.75" Y="2.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAIAAAEAAAAAAAAAAAAAAAAAAAgAAAAAAA=</HashCode>
+      <FileName>Inheritance\Bai3\GiaoDichVang.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
