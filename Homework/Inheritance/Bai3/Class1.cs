@@ -22,13 +22,11 @@ namespace Homework.Inheritance.Bai3
             danhSach.Add(new GiaoDichTienTe("GDT03", new DateTime(2023, 10, 12), 1500000000, 1, 1.0, "VN")); // Đơn giá 1.5 tỷ
 
             // In danh sách ban đầu
-            Console.WriteLine("========================================================= DANH SACH GIAO DICH =========================================================");
+            Console.WriteLine(" DANH SACH GIAO DICH ");
             foreach (var gd in danhSach)
             {
                 Console.WriteLine(gd);
             }
-            Console.WriteLine("=======================================================================================================================================\n");
-
             // 2. Tính tổng số lượng cho từng loại
             int tongSoLuongVang = 0;
             int tongSoLuongTienTe = 0;
